@@ -2,7 +2,7 @@
 // Rev_250808
 // Try to Copy and Paste
 // -----------------------
-
+// 전체 주석 부분을 복사 및 붙여넣기를 해주세요. 그래야 실행이 됩니다.
 
 /* USER CODE BEGIN Header */
 /**
@@ -96,6 +96,33 @@ void Handle_Button_Press(void)
     {
       // 유효한 버튼 눌림으로 판단 - Red LED 토글
       HAL_GPIO_TogglePin(LD5_GPIO_Port, LD5_Pin);
+
+/*  이 코드를 대신 사용하셔도 됩니다. LED 시계방향으로 1개씩 점등하도록 구현했어요. 대신 전체 주석은 삭제해주세요.
+      switch(LED_Color){ // PIN 하나씩만 키고 끄기
+      
+      			case 0: HAL_GPIO_TogglePin(LD3_GPIO_Port, LD3_Pin);
+      					LED_Color++;
+      					break;
+      			case 1: HAL_GPIO_TogglePin(LD3_GPIO_Port, LD3_Pin);
+      					HAL_GPIO_TogglePin(LD4_GPIO_Port, LD5_Pin);
+      					LED_Color++;
+      					break;
+      			case 2: HAL_GPIO_TogglePin(LD4_GPIO_Port, LD5_Pin);
+      					HAL_GPIO_TogglePin(LD5_GPIO_Port, LD6_Pin);
+      					LED_Color++;
+      					break;
+      			case 3: HAL_GPIO_TogglePin(LD5_GPIO_Port, LD6_Pin);
+      					HAL_GPIO_TogglePin(LD6_GPIO_Port, LD4_Pin);
+      					LED_Color++;
+      					break;
+      			case 4: HAL_GPIO_TogglePin(LD6_GPIO_Port, LD4_Pin);
+      					HAL_GPIO_TogglePin(LD3_GPIO_Port, LD3_Pin);
+      					LED_Color = 1;
+      					break;
+      
+      			}
+여기까지가 LED 시계방향 1개씩 점등하는 코드입니다. */
+
     }
     
     // 디바운싱 완료
